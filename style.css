@@ -1,0 +1,11 @@
+body { background: #c98e55; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 46px; display: flex; }
+.block-logger-0 { color: #c2c2b5; font-size: 12px; margin-bottom: 5px; }
+.block-payment-1 { color: #3e6488; font-size: 16px; margin-bottom: 5px; }
+.block-database-2 { color: #3c5946; font-size: 13px; margin-bottom: 5px; }
+.block-router-3 { color: #1e630f; font-size: 13px; margin-bottom: 5px; }
+.block-router-4 { color: #6f006f; font-size: 19px; margin-bottom: 5px; }
+.block-router-5 { color: #b47bdc; font-size: 16px; margin-bottom: 5px; }
+.block-order-6 { color: #c178ee; font-size: 13px; margin-bottom: 5px; }
+.block-config-7 { color: #1223d9; font-size: 16px; margin-bottom: 5px; }
+.block-database-8 { color: #c46f40; font-size: 20px; margin-bottom: 5px; }
